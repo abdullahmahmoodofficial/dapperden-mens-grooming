@@ -1,0 +1,173 @@
+<!doctype html>
+<!--
+  DapperDen Men's Grooming Studio — Website #35 of the 100 Websites Challenge
+  Built by Abdullah Mahmood. See README.md for details.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Book an Appointment — DapperDen Men's Grooming Studio, Lahore | #35</title>
+<meta name="description" content="Book your DapperDen appointment online in under a minute: pick a service and stylist, see the live cost, get an instant booking reference and WhatsApp confirmation." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="notice-strip">
+  <div class="wrap">
+    <span><span class="pulse"></span>&nbsp; <b>Same-day slots open daily</b> — book now and your chair is ready when you arrive.</span>
+    <span>Call us: <a href="tel:+923001234567">0300 123 4567</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="DapperDen Men's Grooming Studio home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M4 20V9.5c0-.8.5-1.5 1.2-1.8L12 5l6.8 2.7c.7.3 1.2 1 1.2 1.8V20h-3.5v-6.5c0-.8-.7-1.5-1.5-1.5h-6c-.8 0-1.5.7-1.5 1.5V20H4z"/><circle cx="12" cy="8.6" r="1.6" fill="#8a6410"/></svg>
+      </span>
+      <span><b>DapperDen</b><small>MEN'S GROOMING STUDIO</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html" data-page="index">Home</a>
+      <a href="services.html" data-page="services">Services</a>
+      <a href="stylists.html" data-page="stylists">Stylists</a>
+      <a href="booking.html" data-page="booking" class="active">Booking</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="contact.html" data-page="contact">Contact</a>
+    </nav>
+    <span class="challenge-tag">100 WEBSITES CHALLENGE · #35</span>
+    <a class="btn btn-primary" href="booking.html">Book an Appointment</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+
+<main id="top">
+<div class="page-hero">
+  <div class="wrap">
+    <span class="chip">Book an Appointment</span>
+    <h1>Your chair, your stylist, your time.</h1>
+    <p class="lead">Pick a service, pick your stylist, pick a date and time — the cost updates live as you choose. Confirm and your booking reference arrives instantly.</p>
+  </div>
+</div>
+
+<section class="block" style="padding-top:36px">
+  <div class="wrap">
+    <div class="steps">
+      <div class="step"><b>1</b><div><strong>Pick a service &amp; stylist</strong><small>9 services, 3 master stylists — or any available stylist.</small></div></div>
+      <div class="step"><b>2</b><div><strong>See the cost live</strong><small>The total updates as you choose — no surprises at the till.</small></div></div>
+      <div class="step"><b>3</b><div><strong>Confirm &amp; get your reference</strong><small>Instant DD-XXXXXX reference plus WhatsApp confirmation.</small></div></div>
+    </div>
+
+    <div class="book-grid">
+      <div class="panel">
+        <h3>Book your appointment</h3>
+        <p class="sub">Takes under a minute. Pay at the studio — cash, card, JazzCash or EasyPaisa.</p>
+        <form id="bookForm" novalidate>
+          <div class="f-grid">
+            <div class="full">
+              <label class="fl">1 · Choose your service</label>
+              <div class="pet-pick" id="svcPick">
+                <button type="button" class="active" data-svc="haircut">Signature Haircut · Rs. 1,500</button>
+                <button type="button" data-svc="colour">Hair Colour · Rs. 3,500</button>
+                <button type="button" data-svc="keratin">Keratin Treatment · Rs. 8,000</button>
+                <button type="button" data-svc="trim">Beard Trim · Rs. 800</button>
+                <button type="button" data-svc="shape">Beard Shape &amp; Style · Rs. 1,200</button>
+                <button type="button" data-svc="shave">Hot-Towel Shave · Rs. 1,800</button>
+                <button type="button" data-svc="cleanup">Skin Cleanup · Rs. 2,500</button>
+                <button type="button" data-svc="facial">Signature Facial · Rs. 4,000</button>
+                <button type="button" data-svc="massage">Head Massage · Rs. 1,500</button>
+              </div>
+            </div>
+            <div class="full">
+              <label class="fl">2 · Choose your stylist</label>
+              <div class="pet-pick" id="styPick">
+                <button type="button" class="active" data-sty="any">Any available stylist</button>
+                <button type="button" data-sty="usman">Usman Raza · Master Barber · +Rs. 500</button>
+                <button type="button" data-sty="bilal">Bilal Ahmed · Beard Specialist · +Rs. 300</button>
+                <button type="button" data-sty="daniyal">Daniyal Khan · Skin Expert · +Rs. 300</button>
+              </div>
+            </div>
+            <div class="full">
+              <label class="fl">3 · Add extras (optional)</label>
+              <div class="pet-pick" id="addonPick">
+                <button type="button" data-addon="wash">Hair Wash · +Rs. 300</button>
+                <button type="button" data-addon="styling">Styling Finish · +Rs. 500</button>
+                <button type="button" data-addon="brows">Eyebrow Threading · +Rs. 300</button>
+              </div>
+            </div>
+            <div>
+              <label class="fl" for="custName">Your name</label>
+              <input id="custName" type="text" placeholder="e.g. Ahmed Raza" autocomplete="name" />
+            </div>
+            <div>
+              <label class="fl" for="custPhone">Mobile number</label>
+              <input id="custPhone" type="tel" placeholder="03XX XXXXXXX" autocomplete="tel" />
+            </div>
+            <div>
+              <label class="fl" for="bookDate">Date</label>
+              <input id="bookDate" type="date" />
+            </div>
+            <div>
+              <label class="fl" for="bookTime">Time</label>
+              <select id="bookTime">
+                <option value="">Select a time</option>
+                <option>11:00 AM</option><option>12:00 PM</option><option>1:00 PM</option>
+                <option>2:00 PM</option><option>3:00 PM</option><option>4:00 PM</option>
+                <option>5:00 PM</option><option>6:00 PM</option><option>7:00 PM</option>
+                <option>8:00 PM</option><option>9:00 PM</option>
+              </select>
+            </div>
+            <div class="full">
+              <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">Confirm Booking →</button>
+            </div>
+          </div>
+        </form>
+        <div class="success" id="successBox" role="status"></div>
+        <p id="waWrap" hidden style="margin-top:14px"><a class="btn btn-ghost" id="waLink" href="#" target="_blank" rel="noopener" style="width:100%;justify-content:center">📱 Confirm on WhatsApp</a></p>
+      </div>
+
+      <div class="summary">
+        <h3>Your booking summary</h3>
+        <div class="sum-row"><span>Service</span><b id="sumSvc">Signature Haircut · Rs. 1,500</b></div>
+        <div class="sum-row"><span>Stylist</span><b id="sumSty">Any available stylist · No extra charge</b></div>
+        <div class="sum-row"><span>Extras</span><b id="sumAddons">None</b></div>
+        <div class="sum-row"><span>Duration &amp; slot</span><b id="sumTime">45 minutes · Select a date</b></div>
+        <div class="sum-total"><span>Total to pay at studio</span><b id="sumTotal">Rs. 1,500</b></div>
+        <p style="font-size:13.5px;color:var(--muted);margin:14px 0 0">No advance payment needed. Cancel or reschedule free up to 2 hours before your slot — just call <a href="tel:+923001234567" style="font-weight:800">0300 123 4567</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>DapperDen Men's Grooming Studio</h4>
+        <p>Sharp haircuts, beard shaping, hot-towel shaves and facials in Lahore. Walk in ordinary, walk out dapper.</p>
+        <p style="margin-top:14px"><b style="color:#fff">Studio Reception:</b><br /><a href="tel:+923001234567" style="display:inline;font-size:19px;font-weight:800;color:#fff">0300 123 4567</a></p>
+      </div>
+      <div><h4>Services</h4>
+        <a href="services.html">Haircuts &amp; Colour</a><a href="services.html">Beard Trim &amp; Shave</a><a href="services.html">Facial &amp; Skin Care</a><a href="services.html">Keratin Treatment</a><a href="about.html">Memberships</a>
+      </div>
+      <div><h4>Studio</h4>
+        <a href="stylists.html">Meet Our Stylists</a><a href="booking.html">Book an Appointment</a><a href="about.html">About DapperDen</a><a href="contact.html">Hours &amp; Location</a>
+      </div>
+      <div><h4>Contact</h4>
+        <a href="tel:+923001234567">0300 123 4567</a><a href="mailto:hello@dapperden.pk">hello@dapperden.pk</a><a href="contact.html">Main Boulevard, Johar Town, Lahore</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 DapperDen Men's Grooming Studio. All rights reserved.</span>
+      <span>Website #35 — 100 Websites Challenge · Built by Abdullah Mahmood</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
